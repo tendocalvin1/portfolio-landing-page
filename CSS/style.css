@@ -1,6 +1,10 @@
-*{
+/* *{
     padding: 0;
     margin: 0;
+    box-sizing: border-box;
+}
+
+body{
     font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -10,6 +14,9 @@ header{
     display: flex;
     align-items: flex-start;
     gap: 16px;
+    max-width: 110px;
+    margin: auto;
+    padding: 64px 24px;
 
 }
 
@@ -26,12 +33,150 @@ nav{
 }
 
 .cta a{
-    flex: 1;
+    text-decoration: none;
     text-align: center;
 }
 
-.tech-stack{
+/* .tech-stack{
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
+} */
+
+.tech-stack{
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+header h2 {
+    font-size: 1.4rem;
+    color: #94a3b8;
+}
+
+header p {
+    max-width: 600px;
+    line-height: 1.6;
+} */
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #0f1724;
+    color: #e6eef8;
+}
+
+.site-header {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 48px 24px 64px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+
+.nav {
+    display: flex;
+    gap: 32px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #94a3b8;
+    font-size: 0.95rem;
+}
+
+.nav a:hover {
+    color: #e6eef8;
+}
+
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+
+.hero h1 {
+    font-size: 2.75rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.hero h2 {
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: #94a3b8;
+}
+
+.hero-text {
+    max-width: 620px;
+    line-height: 1.6;
+    color: #cbd5e1;
+}
+
+
+
+.cta {
+    display: flex;
+    gap: 16px;
+    margin-top: 8px;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background-color: #06b6d4;
+    color: #020617;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+.btn-secondary {
+    border: 1px solid #06b6d4;
+    color: #06b6d4;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(6, 182, 212, 0.1);
+}
+
+
+.tech-stack {
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+
+.remote-badge {
+    align-self: flex-start;
+    margin-top: 8px;
+    padding: 6px 14px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border-radius: 999px;
+    background-color: rgba(6, 182, 212, 0.15);
+    color: #06b6d4;
 }
