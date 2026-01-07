@@ -1,0 +1,37 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+header{
+    flex-direction: column;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+
+}
+
+.cta{
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+
+nav{
+    display: flex;
+    gap: 24px;
+}
+
+.cta a{
+    flex: 1;
+    text-align: center;
+}
+
+.tech-stack{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
